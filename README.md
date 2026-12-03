@@ -1,85 +1,70 @@
 <div align="center">
-  <h1>Hi there, I'm Jean Yves Nkwane 👋</h1>
-  <h3>🎓 Business Informatics Student @ HWR Berlin | Full-Stack, Android & Data Analytics</h3>
+  <h1>Hi, I'm Jean Yves Nkwane</h1>
+  <h3>Business Informatics (B.Sc.) @ HWR Berlin | Software Testing (QA), Data Analytics (SQL &amp; Python) &amp; IT Processes</h3>
 
   <p>
-    <a href="https://www.linkedin.com/in/yves-nkwane-587ab720b">
+    <a href="https://www.linkedin.com/in/jean-yves-nkwane">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:jynkwa@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <img src="https://img.shields.io/badge/Location-Berlin%2C%20Germany-blue?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/Status-Open%20for%20Spring%202027-success?style=for-the-badge" alt="Status" />
   </p>
 </div>
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 🎓 **Education**: Studying Business Informatics in Germany (**HWR Berlin** & **Brandenburg University of Applied Sciences**).
-- 💼 **Focus**: Passionate about **Full-Stack Web Development**, modern **Android Mobile Development**, and **Data Analytics**.
-- 🌟 **Hands-on Philosophy**: I believe in learning by shipping real-world products with responsive design, real-time sync, and clean architecture.
-- 🎯 **Looking for**: Actively seeking a **Working Student** (*Werkstudent*) or **Internship** position in **Software Engineering** or **Data Analytics** in Berlin / Remote.
+- **Education:** 6th-semester **B.Sc. Business Informatics (*Wirtschaftsinformatik*)** at **HWR Berlin** (155+ ECTS completed; previously TH Brandenburg).
+- **Hands-on Experience:** Working Student at **CWC Recruitment** in Berlin — **Software Testing & QA** on the internal web app *Wilvin* (manual & automated testing, bug tracking in English with developers) and **Operations / ATS Data Quality & Compliance**.
+- **Focus Areas:** **Software Testing (QA)**, **Data Analytics (SQL, Python, Pandas, Scikit-Learn)**, **Business Processes (BPMN, ERP, DMS)**, and **Web / Android Prototyping**.
+- **Languages:** French (Native) · German (C1 / DSH-2) · English (Fluent, B2/C1).
+- **Looking for (Berlin, hybrid/on-site):** A **5–6 month full-time mandatory internship (*Pflichtpraktikum*)** starting **Feb–Apr 2027** (Summer Semester 2027), as well as a technical **Working Student (*Werkstudent*)** role in QA/Testing, IT Processes/ERP/DMS, Data Analytics, or Product Operations.
 
 ---
 
-### 🏆 Featured Projects
+### Featured Projects
 
-| Project | Tech Stack | Highlights | Links |
+| Project | Tech Stack | What It Demonstrates | Links |
 | :--- | :--- | :--- | :--- |
-| **💍 Wedding Photo Live** | `React`, `TypeScript`, `Vite`, `Firebase` | Real-time photo gallery, collaborative live slideshow on projector, host moderation & QR code sharing. | [📂 Repo](https://github.com/Nejy190501/wedding-photo-live) • [✨ Live Demo](https://photos-mariage-leonie-liverance.netlify.app/) |
-| **🏠 WG Manager (Compose)** | `Kotlin`, `Jetpack Compose`, `Firebase` | Android app managing shared apartments: task delegation, grocery lists, finance tracking & real-time DB. | [📂 Repo](https://github.com/Nejy190501/wg-manager-android-compose) |
-| **💒 Wedding Planner App** | `React`, `TypeScript`, `Tailwind`, `Leaflet` | Interactive digital invitation and wedding platform with live RSVP and location maps. | [📂 Repo](https://github.com/Nejy190501/wedding-planner-react-app) • [✨ Live Demo](https://leonie-et-liverance.netlify.app/) |
-| **📈 Global Finance Analytics** | `Python`, `Pandas`, `Jupyter` | Quantitative econometric research examining financial sector development vs. economic growth across 216 countries. | [📂 Repo](https://github.com/Nejy190501/global-finance-data-analytics) |
-| **🎮 Java Multiplayer Quiz** | `Java`, `Sockets`, `Multithreading` | Client-Server network quiz application demonstrating TCP socket programming, concurrency, and GUI design. | [📂 Repo](https://github.com/Nejy190501/java-multiplayer-quiz) |
-| **📅 Berlin Pioneer Weekend** | `TypeScript`, `PWA`, `Tailwind` | Progressive Web App with offline schedule planning, dark mode, and real-time event updates. | [📂 Repo](https://github.com/Nejy190501/berlin-pioneer-weekend-app) • [✨ Live Demo](https://programme-week-end-pionnier-berlin-fr.netlify.app/) |
+| **Wedding Photo Live** | `React`, `TypeScript`, `Vite`, `Firebase`, `Tailwind` | Live mobile-first PWA used at a real wedding: QR-code photo uploads without login, real-time gallery, slideshow & host moderation. | [Repo](https://github.com/Nejy190501/wedding-photo-live) · [Live Demo](https://photos-mariage-leonie-liverance.netlify.app/) |
+| **WG Manager (Android)** | `Kotlin`, `Jetpack Compose`, `Material 3`, `Firebase` | Native Android app for shared-living management (20 screens, tasks, shopping, cost-splitting, role-based access). HWR Berlin grade: 1.3. | [Repo](https://github.com/Nejy190501/wg-manager-android-compose) · [APK v1.0](https://github.com/Nejy190501/wg-manager-android-compose/blob/main/release/app-debug.apk) |
+| **Global Finance Data Analytics** | `Python`, `Pandas`, `Matplotlib`, `Seaborn`, `Jupyter` | Team World Bank panel analysis (216 countries, 2004–2021). My part (SQ5): retail banking shift (ATMs vs. bank branches) & GDP correlation. | [Repo](https://github.com/Nejy190501/global-finance-data-analytics) · [My Notebook (SQ5)](https://github.com/Nejy190501/global-finance-data-analytics/blob/master/notebooks/yves_sq_5/sq5.ipynb) |
+| **Vacation Accommodation Analysis** | `Python`, `Scikit-Learn`, `Pandas`, `Seaborn` | End-to-end pricing analysis, regression modeling, and K-Means market segmentation across 1,200+ vacation listings. | [Repo](https://github.com/Nejy190501/vacation-accommodation-analysis) |
+| **Java Multiplayer Quiz** | `Java`, `TCP Sockets`, `Multithreading` | Client-server multiplayer quiz demonstrating socket programming, concurrency, and OOP design. | [Repo](https://github.com/Nejy190501/java-multiplayer-quiz) |
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
-**Frontend & Mobile:**  
+**Data, Databases & Business Processes:**
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpack-compose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
-</p>
-
-**Backend, Data & Cloud:**  
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+**Web, Mobile & Dev Tools:**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpack-compose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
 
-### 📊 GitHub Activity & Metrics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nejy190501&theme=radical" alt="Jean Yves's GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nejy190501&theme=radical" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Nejy190501&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 <div align="center">
-  <p>💡 <i>"Continuous improvement over delayed perfection."</i></p>
-  <p>Feel free to reach out via <a href="https://www.linkedin.com/in/yves-nkwane-587ab720b"><b>LinkedIn</b></a> or by <a href="mailto:jynkwa@gmail.com"><b>Email</b></a>!</p>
+  <p>Feel free to reach out via <a href="https://www.linkedin.com/in/jean-yves-nkwane"><b>LinkedIn</b></a> or <a href="mailto:jynkwa@gmail.com"><b>Email</b></a>.</p>
 </div>
